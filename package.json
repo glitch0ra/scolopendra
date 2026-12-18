@@ -1,0 +1,11 @@
+{
+  "name": "scolopendra-desktop",
+  "version": "1.0.0",
+  "description": "A tiny pixel companion for your desktop",
+  "main": "main.js",
+  "author": "Scolopendra Studio",
+  "license": "MIT",
+  "scripts": { "start": "electron .", "dist": "electron-builder --win nsis --x64", "dist:dir": "electron-builder --dir" },
+  "devDependencies": { "electron": "^33.2.1", "electron-builder": "^25.1.8" },
+  "build": { "appId": "studio.scolopendra.desktop", "productName": "Тихий сосед", "asar": true, "files": ["main.js", "preload.js", "index.html", "pet.html", "style.css", "app.js", "pet.js", "package.json"], "win": { "target": [{ "target": "nsis", "arch": ["x64"] }], "artifactName": "Scolopendra-Setup-${version}.${ext}" }, "nsis": { "oneClick": false, "allowToChangeInstallationDirectory": true, "createDesktopShortcut": true, "createStartMenuShortcut": true, "shortcutName": "Тихий сосед" } }
+}
